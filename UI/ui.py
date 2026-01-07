@@ -4,8 +4,13 @@ import pandas as pd
 import joblib
 
 # Load the trained model and label encoder
-rf_classifier = joblib.load('/Users/bhushan/Desktop/venv/Chennai Water Quality 02/Model(s)/Random Forest Joblib/rf_classifier_model.joblib')
-label_encoder = joblib.load('/Users/bhushan/Desktop/venv/Chennai Water Quality 02/Model(s)/Random Forest Joblib/label_encoder.joblib')
+import os
+base_path = os.path.dirname(os.path.abspath(__file__))
+model_path = os.path.join(base_path, '..', 'Model(s)', 'Random Forest Joblib', 'rf_classifier_model.joblib')
+encoder_path = os.path.join(base_path, '..', 'Model(s)', 'Random Forest Joblib', 'label_encoder.joblib')
+
+rf_classifier = joblib.load(model_path)
+label_encoder = joblib.load(encoder_path)
 
 # Create the main window
 root = tk.Tk()
