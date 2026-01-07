@@ -1,4 +1,4 @@
-# Water Quality Prediction using Random Forest Classifier
+# Water Quality Determination using Random Forest Classifier
 
 This project, developed as a partial fulfillment for the Bachelor of Technology in Computer Science & Engineering at SRM Institute of Science & Technology, focuses on creating a machine learning model to predict and classify water quality. The model uses a Random Forest Classifier trained on data from the Tamil Nadu Pollution Control Board (TNPCB) to categorize water samples into four distinct classes, offering a rapid and efficient tool for environmental monitoring.
 
